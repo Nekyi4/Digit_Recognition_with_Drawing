@@ -1,0 +1,15 @@
+Digit Recognition Model Analysis and Evaluation
+
+Set up:
+- Model is trained and reaches ~99% test accuracy on MNIST dataset
+- Model is relatively small so it should not overfit
+
+Observations:
+- The accuracy of predictions of digits submitted by the users is way lower than 99%
+- Digit not being centered can have drastic effects on model's predictions accuracy
+- Depending on the digit, the drawing being even at a slight angle can drastically impact prediction accuracy
+
+Conclusions:
+- Even if the accuracy on test set is high, it does not mean that the model will perform well in real world 
+- Since the model is learning on a dataset, the model can be fundamentally flawed even if correct parameters are chosen, if the dataset is flawed 
+- Even small changes like changing the position of the digit, drawing it at a slight angle and such can drastically alter the performance of the model if it was not taught to deal with such situtations

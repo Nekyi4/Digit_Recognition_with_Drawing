@@ -1,0 +1,5 @@
+# Ignore model and temporary drawing images
+mnist_cnn.h5
+digit.png
+__pycache__/
+*.pyc
